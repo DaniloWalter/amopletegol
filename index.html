@@ -1577,9 +1577,9 @@ function renderPalmares(){
   var now = new Date();
   var expire = new Date('2027-01-01T00:00:00-03:00');
   if (now >= expire) return;
-  var seen = false;
-  try { seen = !!localStorage.getItem('popup_torneoFco_v1'); } catch(e) {}
-  if (seen) return;
+  var visto = 0;
+  try { visto = parseInt(localStorage.getItem('popup_torneoFco_v1') || '0'); } catch(e) {}
+  if (visto >= 3) return;
   var overlay = document.getElementById('video-popup-overlay');
   overlay.classList.add('show');
   overlay.addEventListener('click', function(e) {
@@ -1592,7 +1592,7 @@ function closeVideoPopup() {
   overlay.classList.remove('show');
   var vid = document.getElementById('video-popup-player');
   vid.pause();
-  try { localStorage.setItem('popup_torneoFco_v1', '1'); } catch(e) {}
+  try { var c = parseInt(localStorage.getItem('popup_torneoFco_v1') || '0'); localStorage.setItem('popup_torneoFco_v1', String(c + 1)); } catch(e) {}
 };
 </script>
 
