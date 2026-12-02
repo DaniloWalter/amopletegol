@@ -1508,7 +1508,7 @@ function renderPalmares(){
         </div>
       </div>
       ${statsHtml}
-      ${p.photo?`<div style="margin-top:14px;border-radius:8px;overflow:hidden;"><img src="${p.photo==='PHOTO_9697'?PALM_PHOTO_9697:p.photo==='PHOTO_2021'?PALM_PHOTO_2021:p.photo==='PHOTO_2022'?PALM_PHOTO_2022:p.photo==='PHOTO_2023'?PALM_PHOTO_2023:p.photo==='PHOTO_2026'?PALM_PHOTO_2026:''}" style="width:100%;height:${p.photoH||"230px"};object-fit:contain;background:#000;display:block;"></div>`:``}
+      ${p.photo?`<div style="margin-top:14px;border-radius:8px;overflow:hidden;"><img src="${p.photo==='PHOTO_9697'?PALM_PHOTO_9697:p.photo==='PHOTO_2021'?PALM_PHOTO_2021:p.photo==='PHOTO_2022'?PALM_PHOTO_2022:p.photo==='PHOTO_2023'?PALM_PHOTO_2023:p.photo==='PHOTO_2026'?PALM_PHOTO_2026:p.photo==='CLAUSURA2026'?PALM_PHOTO_CLAUSURA2026:''}" style="width:100%;height:${p.photoH||"230px"};object-fit:contain;background:#000;display:block;"></div>`:``}
     </div>`;
   });
   document.getElementById('b-palmares').innerHTML=`<div style="padding:0 4px">${h}</div>`;
